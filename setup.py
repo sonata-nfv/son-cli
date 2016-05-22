@@ -26,15 +26,14 @@ setup(
         package_data= {
             'son': ['package/templates/*', 'workspace/samples/*']
         },
-        install_requires=['setuptools', 'pyaml', 'jsonschema', 'validators', 'requests', 'coloredlogs', 'paramiko', 'gevent'],
+        install_requires=['setuptools', 'pyaml', 'jsonschema', 'validators', 'requests', 'coloredlogs'],
         zip_safe=False,
         entry_points={
             'console_scripts': [
                 'son-workspace=son.workspace.workspace:main',
                 'son-package=son.package.package:main',
                 'son-publish=son.catalogue.publish:main',
-                'son-push=son.push.push:main',
-                'son-monitor=son.monitor.monitor:main'
+                'son-push=son.push.push:main'
             ],
         },
         test_suite='son',
